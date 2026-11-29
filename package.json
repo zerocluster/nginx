@@ -1,6 +1,6 @@
 {
     "name": "@zerocluster/nginx",
-    "version": "3.16.61",
+    "version": "3.16.62",
     "private": true,
     "description": "Nginx service",
     "keywords": [
