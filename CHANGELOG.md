@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.17.0 (2026-12-05)
+
+**New features**:
+
+- \[MINOR] feat: rename env.name to env.appName (● [2dffa54](https://github.com/zerocluster/nginx/commit/2dffa54); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [f32ce61](https://github.com/zerocluster/nginx/commit/f32ce61), [1a80a50](https://github.com/zerocluster/nginx/commit/1a80a50); 👬 zdm)
+
+Compare with the previous release: [v3.16.65...v3.17.0](https://github.com/zerocluster/nginx/compare/v3.16.65...v3.17.0)
+
 ### v3.16.65 (2026-12-04)
 
 **Other changes**:
