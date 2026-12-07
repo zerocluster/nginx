@@ -26,6 +26,7 @@ components:
     realIpHeader: x-forwarded-for
 
   privateHttpServer:
+    port: 0
     nginx:
       enabled: false
       # serverNames: [nginx]
