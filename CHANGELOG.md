@@ -1,5 +1,19 @@
 # Changelog
 
+### v3.18.2 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: remove nginx upstream certificate handling (● [5b02dca](https://github.com/zerocluster/nginx/commit/5b02dca); 👬 zdm)
+
+**Other changes**:
+
+- docs: update (● [cd41aae](https://github.com/zerocluster/nginx/commit/cd41aae); 👬 zdm)
+
+- docs: update docs (● [f3fdc55](https://github.com/zerocluster/nginx/commit/f3fdc55); 👬 zdm)
+
+Compare with the previous release: [v3.18.1...v3.18.2](https://github.com/zerocluster/nginx/compare/v3.18.1...v3.18.2)
+
 ### v3.18.1 (2026-12-08)
 
 **Bug fixes**:
