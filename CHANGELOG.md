@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.19.0 (2026-12-08)
+
+**New features**:
+
+- \[MINOR] feat: enable nginx control reload and geoip support (● [dcb51e1](https://github.com/zerocluster/nginx/commit/dcb51e1); 👬 zdm)
+
+**Other changes**:
+
+- build(deps): update nginx version from latest to next (● [a67855e](https://github.com/zerocluster/nginx/commit/a67855e); 👬 zdm)
+
+Compare with the previous release: [v3.18.3...v3.19.0](https://github.com/zerocluster/nginx/compare/v3.18.3...v3.19.0)
+
 ### v3.18.3 (2026-12-08)
 
 **Other changes**:
