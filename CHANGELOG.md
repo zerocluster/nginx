@@ -1,5 +1,23 @@
 # Changelog
 
+### v3.18.0 (2026-12-08)
+
+**New features**:
+
+- \[MINOR] feat: add nginx component support (● [7f6dcae](https://github.com/zerocluster/nginx/commit/7f6dcae); 👬 zdm)
+
+- \[MINOR] feat: add private HTTP server port setting (● [88b9caf](https://github.com/zerocluster/nginx/commit/88b9caf); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update private HTTP server port configuration (● [2d75b82](https://github.com/zerocluster/nginx/commit/2d75b82); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [3293ee2](https://github.com/zerocluster/nginx/commit/3293ee2); 👬 zdm)
+
+Compare with the previous release: [v3.17.2...v3.18.0](https://github.com/zerocluster/nginx/compare/v3.17.2...v3.18.0)
+
 ### v3.17.2 (2026-12-06)
 
 **Other changes**:
