@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.19.1 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: include control socket path in nginx command (● [b30cb8e](https://github.com/zerocluster/nginx/commit/b30cb8e); 👬 zdm)
+
+Compare with the previous release: [v3.19.0...v3.19.1](https://github.com/zerocluster/nginx/compare/v3.19.0...v3.19.1)
+
 ### v3.19.0 (2026-12-08)
 
 **New features**:
