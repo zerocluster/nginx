@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.18.1 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use destroy when nginx process exits (● [873ffc5](https://github.com/zerocluster/nginx/commit/873ffc5); 👬 zdm)
+
+Compare with the previous release: [v3.18.0...v3.18.1](https://github.com/zerocluster/nginx/compare/v3.18.0...v3.18.1)
+
 ### v3.18.0 (2026-12-08)
 
 **New features**:
