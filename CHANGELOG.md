@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.19.2 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: prefix nginx control socket path with unix scheme (● [d749d55](https://github.com/zerocluster/nginx/commit/d749d55); 👬 zdm)
+
+Compare with the previous release: [v3.19.1...v3.19.2](https://github.com/zerocluster/nginx/compare/v3.19.1...v3.19.2)
+
 ### v3.19.1 (2026-12-08)
 
 **Bug fixes**:
