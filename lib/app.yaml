@@ -26,6 +26,4 @@ components:
     realIpHeader: x-forwarded-for
 
   privateHttpServer:
-    nginx:
-      enabled: false
-      # serverNames: [nginx]
+    port: 84

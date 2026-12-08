@@ -34,7 +34,7 @@ docker run \
     -p 80:80 \
     -p 81:81 \
     -p 5432:5432 \
-    -v /var/local/zerocluster/nginx:/var/local \
+    -v /var/local/zerocluster/nginx:/var/local/package \
     --hostname nginx \
     --entrypoint bash \
     ghcr.io/zerocluster/nginx

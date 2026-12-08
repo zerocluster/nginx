@@ -1,5 +1,53 @@
 # Changelog
 
+### v3.18.3 (2026-12-08)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [d4db1d4](https://github.com/zerocluster/nginx/commit/d4db1d4); 👬 zdm)
+
+Compare with the previous release: [v3.18.2...v3.18.3](https://github.com/zerocluster/nginx/compare/v3.18.2...v3.18.3)
+
+### v3.18.2 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: remove nginx upstream certificate handling (● [5b02dca](https://github.com/zerocluster/nginx/commit/5b02dca); 👬 zdm)
+
+**Other changes**:
+
+- docs: update (● [cd41aae](https://github.com/zerocluster/nginx/commit/cd41aae); 👬 zdm)
+
+- docs: update docs (● [f3fdc55](https://github.com/zerocluster/nginx/commit/f3fdc55); 👬 zdm)
+
+Compare with the previous release: [v3.18.1...v3.18.2](https://github.com/zerocluster/nginx/compare/v3.18.1...v3.18.2)
+
+### v3.18.1 (2026-12-08)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use destroy when nginx process exits (● [873ffc5](https://github.com/zerocluster/nginx/commit/873ffc5); 👬 zdm)
+
+Compare with the previous release: [v3.18.0...v3.18.1](https://github.com/zerocluster/nginx/compare/v3.18.0...v3.18.1)
+
+### v3.18.0 (2026-12-08)
+
+**New features**:
+
+- \[MINOR] feat: add nginx component support (● [7f6dcae](https://github.com/zerocluster/nginx/commit/7f6dcae); 👬 zdm)
+
+- \[MINOR] feat: add private HTTP server port setting (● [88b9caf](https://github.com/zerocluster/nginx/commit/88b9caf); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: update private HTTP server port configuration (● [2d75b82](https://github.com/zerocluster/nginx/commit/2d75b82); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [3293ee2](https://github.com/zerocluster/nginx/commit/3293ee2); 👬 zdm)
+
+Compare with the previous release: [v3.17.2...v3.18.0](https://github.com/zerocluster/nginx/compare/v3.17.2...v3.18.0)
+
 ### v3.17.2 (2026-12-06)
 
 **Other changes**:
