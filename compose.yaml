@@ -49,7 +49,7 @@ services:
     build:
       context: .
       args:
-        NGINX_VERSION: latest
+        NGINX_VERSION: next
       secrets:
         - id=GITHUB_TOKEN,env=GITHUB_TOKEN
 
