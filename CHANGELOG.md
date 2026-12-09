@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.19.3 (2026-12-09)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [56ba4ac](https://github.com/zerocluster/nginx/commit/56ba4ac); 👬 zdm)
+
+- docs: update (● [549cf49](https://github.com/zerocluster/nginx/commit/549cf49); 👬 zdm)
+
+- docs: update docs (● [2a91868](https://github.com/zerocluster/nginx/commit/2a91868); 👬 zdm)
+
+Compare with the previous release: [v3.19.2...v3.19.3](https://github.com/zerocluster/nginx/compare/v3.19.2...v3.19.3)
+
 ### v3.19.2 (2026-12-08)
 
 **Bug fixes**:
