@@ -58,6 +58,6 @@ Time intervals can be specified in milliseconds, seconds, minutes, hours, days a
 - `"M"` months, 30 days
 - `"y"` years, 365 days
 
-Multiple units can be combined in a single value by specifying them in the order from the most to the least significant, and optionally separated by whitespace. For example, “1h 30m” specifies the same time as “90m” or “5400s”. A value without a suffix means seconds. It is recommended to always specify a suffix.
+Multiple units can be combined in a single value by specifying them in the order from the most to the least significant, and optionally separated by whitespace. For example, `"1h 30m"` specifies the same time as `"90m"` or `"5400s"`. A value without a suffix means seconds. It is recommended to always specify a suffix.
 
 Some of the time intervals can be specified only with a seconds resolution.
