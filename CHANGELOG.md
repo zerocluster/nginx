@@ -1,5 +1,21 @@
 # Changelog
 
+### v3.19.5 (2026-12-10)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix acme upstream (● [0e826b0](https://github.com/zerocluster/nginx/commit/0e826b0); 👬 zdm)
+
+- \[PATCH] fix: respect the configured private HTTP server address (● [12bc087](https://github.com/zerocluster/nginx/commit/12bc087); 👬 zdm)
+
+- \[PATCH] fix: use port 83 (● [3c95ad6](https://github.com/zerocluster/nginx/commit/3c95ad6); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [6e4f3f3](https://github.com/zerocluster/nginx/commit/6e4f3f3), [759d6f8](https://github.com/zerocluster/nginx/commit/759d6f8); 👬 zdm)
+
+Compare with the previous release: [v3.19.4...v3.19.5](https://github.com/zerocluster/nginx/compare/v3.19.4...v3.19.5)
+
 ### v3.19.4 (2026-12-10)
 
 **Other changes**:
