@@ -1,5 +1,19 @@
 # Changelog
 
+### v3.19.6 (2026-12-11)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix default ports (● [d2f80e2](https://github.com/zerocluster/nginx/commit/d2f80e2), [5b7fadf](https://github.com/zerocluster/nginx/commit/5b7fadf), [e8a651f](https://github.com/zerocluster/nginx/commit/e8a651f); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [fe0f87b](https://github.com/zerocluster/nginx/commit/fe0f87b); 👬 zdm)
+
+- docs: update docs (● [01eeb13](https://github.com/zerocluster/nginx/commit/01eeb13); 👬 zdm)
+
+Compare with the previous release: [v3.19.5...v3.19.6](https://github.com/zerocluster/nginx/compare/v3.19.5...v3.19.6)
+
 ### v3.19.5 (2026-12-10)
 
 **Bug fixes**:
