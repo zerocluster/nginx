@@ -27,7 +27,8 @@ docker run \
     --rm -it \
     --network devel_network \
     -p 80:80 \
-    -p 81:81 \
+    -p 443:443 \
+    -p 8080:8080 \
     -p 5432:5432 \
     -v /var/local/zerocluster/nginx:/var/local/package \
     --hostname nginx \
