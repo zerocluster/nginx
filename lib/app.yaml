@@ -26,4 +26,4 @@ components:
     realIpHeader: x-forwarded-for
 
   privateHttpServer:
-    port: 83
+    port: 8008
