@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.19.9 (2026-12-12)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: rename app services to environments (● [8221428](https://github.com/zerocluster/nginx/commit/8221428); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [29b16cb](https://github.com/zerocluster/nginx/commit/29b16cb); 👬 zdm)
+
+Compare with the previous release: [v3.19.8...v3.19.9](https://github.com/zerocluster/nginx/compare/v3.19.8...v3.19.9)
+
 ### v3.19.8 (2026-12-11)
 
 **Other changes**:
