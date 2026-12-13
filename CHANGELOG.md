@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.19.12 (2026-12-13)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: add app required components (● [331234b](https://github.com/zerocluster/nginx/commit/331234b); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [502bf53](https://github.com/zerocluster/nginx/commit/502bf53); 👬 zdm)
+
+Compare with the previous release: [v3.19.11...v3.19.12](https://github.com/zerocluster/nginx/compare/v3.19.11...v3.19.12)
+
 ### v3.19.11 (2026-12-13)
 
 **Other changes**:
