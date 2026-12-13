@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.19.10 (2026-12-13)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [bee568e](https://github.com/zerocluster/nginx/commit/bee568e); 👬 zdm)
+
+Compare with the previous release: [v3.19.9...v3.19.10](https://github.com/zerocluster/nginx/compare/v3.19.9...v3.19.10)
+
 ### v3.19.9 (2026-12-12)
 
 **Code refactoring**:
