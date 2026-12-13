@@ -3,10 +3,12 @@ dependencies:
 
 environments:
   default:
-    components:
+    requiredComponents:
       acme: true
       nginx: true
       rpc: true
+
+    components: ~
 
 defaultEnvironmentName: default
 
