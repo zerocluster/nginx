@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.19.15 (2026-12-14)
+
+**Bug fixes**:
+
+- \[PATCH] fix: use private HTTP server hostname for ACME upstream (● [b304cd6](https://github.com/zerocluster/nginx/commit/b304cd6); 👬 zdm)
+
+Compare with the previous release: [v3.19.14...v3.19.15](https://github.com/zerocluster/nginx/compare/v3.19.14...v3.19.15)
+
 ### v3.19.14 (2026-12-14)
 
 **Other changes**:
