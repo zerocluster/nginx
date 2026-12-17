@@ -1,5 +1,43 @@
 # Changelog
 
+### v3.20.0 (2026-12-17)
+
+**New features**:
+
+- \[MINOR] feat: add nginx service discovery integration (● [fb76db3](https://github.com/zerocluster/nginx/commit/fb76db3); 👬 zdm)
+
+- \[MINOR] feat: validate nginx proxy service discovery metadata (● [0f4eab2](https://github.com/zerocluster/nginx/commit/0f4eab2); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: prevent duplicate nginx proxy discovery (● [fbfeb5d](https://github.com/zerocluster/nginx/commit/fbfeb5d); 👬 zdm)
+
+- \[PATCH] fix: prevent duplicate proxy upstream operations (● [b70a155](https://github.com/zerocluster/nginx/commit/b70a155); 👬 zdm)
+
+- \[PATCH] fix: update nginx service discovery setup (● [992a335](https://github.com/zerocluster/nginx/commit/992a335); 👬 zdm)
+
+- \[PATCH] fix: use valid tcp base URLs in service discovery (● [3c49562](https://github.com/zerocluster/nginx/commit/3c49562); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: centralize nginx proxy id creation (● [a8e71e4](https://github.com/zerocluster/nginx/commit/a8e71e4); 👬 zdm)
+
+- \[PATCH] refactor: improve nginx startup and config lifecycle (● [1b39bdf](https://github.com/zerocluster/nginx/commit/1b39bdf); 👬 zdm)
+
+- \[PATCH] refactor: remove dynamic proxy rpc and add after-start hook (● [d5a664b](https://github.com/zerocluster/nginx/commit/d5a664b); 👬 zdm)
+
+- \[PATCH] refactor: use async template rendering and file writes (● [c3a78de](https://github.com/zerocluster/nginx/commit/c3a78de); 👬 zdm)
+
+**Other changes**:
+
+- build(deps): remove nginx upstream optional dependency (● [71b3bf8](https://github.com/zerocluster/nginx/commit/71b3bf8); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [b54f1ba](https://github.com/zerocluster/nginx/commit/b54f1ba); 👬 zdm)
+
+- docs: update docs (● [709c567](https://github.com/zerocluster/nginx/commit/709c567); 👬 zdm)
+
+Compare with the previous release: [v3.19.17...v3.20.0](https://github.com/zerocluster/nginx/compare/v3.19.17...v3.20.0)
+
 ### v3.19.17 (2026-12-14)
 
 **Bug fixes**:
