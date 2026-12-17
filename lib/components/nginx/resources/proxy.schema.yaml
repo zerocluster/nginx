@@ -1,0 +1,38 @@
+type: object
+properties:
+  upstreamPort: { type: integer, format: ip-port }
+  upstreamProxyProtocol: { enum: [false, v1, v2] }
+  serverNames:
+    anyOf:
+      - type: "null"
+      - { type: string, format: nginx-server-name }
+      - { type: array, items: { type: string, format: nginx-server-name }, uniqueItems: true }
+
+  servers:
+    type: array
+    minItems: 1
+    items:
+      type: object
+      properties:
+        port: { type: integer, format: ip-port }
+        type: { enum: [http, tcp, udp] }
+        useProxyProtocol: { type: boolean }
+        useTls: { type: boolean }
+        alpnProtocol: { type: string, format: alpn-protocol-name }
+        maxBodySize: { type: string, format: digital-size }
+        cacheEnabled: { type: boolean }
+        cacheBypass: { type: boolean }
+        httpsRedirectPort:
+          anyOf:
+            - type: "null"
+            - { type: integer, format: ip-port }
+        hstsMaxAge:
+          anyOf:
+            - type: "null"
+            - { type: string, format: interval }
+        hstsSubdomains: { type: boolean }
+
+      additionalProperties: false
+      required: [port]
+additionalProperties: false
+required: [upstreamPort, servers]
