@@ -1,6 +1,5 @@
 type: object
 properties:
-  upstreamPort: { type: integer, format: ip-port }
   upstreamProxyProtocol: { enum: [false, v1, v2] }
   serverNames:
     anyOf:
@@ -35,4 +34,4 @@ properties:
       additionalProperties: false
       required: [port]
 additionalProperties: false
-required: [upstreamPort, servers]
+required: [servers]
