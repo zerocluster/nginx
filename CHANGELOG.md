@@ -1,5 +1,15 @@
 # Changelog
 
+### v3.20.1 (2026-12-17)
+
+**Other changes**:
+
+- chore: add nginx config generation logs (● [09e2b30](https://github.com/zerocluster/nginx/commit/09e2b30); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [d13149b](https://github.com/zerocluster/nginx/commit/d13149b); 👬 zdm)
+
+Compare with the previous release: [v3.20.0...v3.20.1](https://github.com/zerocluster/nginx/compare/v3.20.0...v3.20.1)
+
 ### v3.20.0 (2026-12-17)
 
 **New features**:
