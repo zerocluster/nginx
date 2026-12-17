@@ -1,5 +1,29 @@
 # Changelog
 
+### v3.20.2 (2026-12-17)
+
+**Bug fixes**:
+
+- \[PATCH] fix: fix add proxy (● [a4874c3](https://github.com/zerocluster/nginx/commit/a4874c3), [cc62f8b](https://github.com/zerocluster/nginx/commit/cc62f8b); 👬 zdm)
+
+- \[PATCH] fix: fix config generation log (● [565b337](https://github.com/zerocluster/nginx/commit/565b337), [dd25f5e](https://github.com/zerocluster/nginx/commit/dd25f5e); 👬 zdm)
+
+- \[PATCH] fix: fix nginx reload (● [c85067c](https://github.com/zerocluster/nginx/commit/c85067c), [da50638](https://github.com/zerocluster/nginx/commit/da50638); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: proxy upstreamPort removed (● [cc13dba](https://github.com/zerocluster/nginx/commit/cc13dba); 👬 zdm)
+
+**Other changes**:
+
+- build(deps): add cluster dependency (● [01005cb](https://github.com/zerocluster/nginx/commit/01005cb); 👬 zdm)
+
+- chore: rename methods (● [09f85d7](https://github.com/zerocluster/nginx/commit/09f85d7); 👬 zdm)
+
+- chore(deps): update locked dependencies (● [630be9b](https://github.com/zerocluster/nginx/commit/630be9b); 👬 zdm)
+
+Compare with the previous release: [v3.20.1...v3.20.2](https://github.com/zerocluster/nginx/compare/v3.20.1...v3.20.2)
+
 ### v3.20.1 (2026-12-17)
 
 **Other changes**:
