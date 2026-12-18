@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.20.3 (2026-12-18)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [7992a8f](https://github.com/zerocluster/nginx/commit/7992a8f); 👬 zdm)
+
+Compare with the previous release: [v3.20.2...v3.20.3](https://github.com/zerocluster/nginx/compare/v3.20.2...v3.20.3)
+
 ### v3.20.2 (2026-12-17)
 
 **Bug fixes**:
