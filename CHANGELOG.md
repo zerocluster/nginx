@@ -1,5 +1,23 @@
 # Changelog
 
+### v3.21.0 (2026-12-19)
+
+**New features**:
+
+- \[MINOR] feat: add nginx listener backlog configuration (● [9d7c340](https://github.com/zerocluster/nginx/commit/9d7c340); 👬 zdm)
+
+**Bug fixes**:
+
+- \[PATCH] fix: adjust stream proxy timeout settings (● [4444b5e](https://github.com/zerocluster/nginx/commit/4444b5e); 👬 zdm)
+
+- \[PATCH] fix: raise nginx worker and proxy timeout limits (● [e3280c3](https://github.com/zerocluster/nginx/commit/e3280c3); 👬 zdm)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: move proxy schema to resources schemas directory (● [44ebe40](https://github.com/zerocluster/nginx/commit/44ebe40); 👬 zdm)
+
+Compare with the previous release: [v3.20.6...v3.21.0](https://github.com/zerocluster/nginx/compare/v3.20.6...v3.21.0)
+
 ### v3.20.6 (2026-12-19)
 
 **Bug fixes**:
