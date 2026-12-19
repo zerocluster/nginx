@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.20.4 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: sanitize nginx proxy service identifiers (● [92617bb](https://github.com/zerocluster/nginx/commit/92617bb); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [ce4da70](https://github.com/zerocluster/nginx/commit/ce4da70); 👬 zdm)
+
+Compare with the previous release: [v3.20.3...v3.20.4](https://github.com/zerocluster/nginx/compare/v3.20.3...v3.20.4)
+
 ### v3.20.3 (2026-12-18)
 
 **Other changes**:
