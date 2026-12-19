@@ -1,5 +1,17 @@
 # Changelog
 
+### v3.20.6 (2026-12-19)
+
+**Bug fixes**:
+
+- \[PATCH] fix: rename environments to configurations (● [b6d87ae](https://github.com/zerocluster/nginx/commit/b6d87ae); 👬 zdm)
+
+**Other changes**:
+
+- chore(deps): update locked dependencies (● [f82e31e](https://github.com/zerocluster/nginx/commit/f82e31e); 👬 zdm)
+
+Compare with the previous release: [v3.20.5...v3.20.6](https://github.com/zerocluster/nginx/compare/v3.20.5...v3.20.6)
+
 ### v3.20.5 (2026-12-19)
 
 **Code refactoring**:
