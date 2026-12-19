@@ -1,5 +1,13 @@
 # Changelog
 
+### v3.20.5 (2026-12-19)
+
+**Code refactoring**:
+
+- \[PATCH] refactor: reorder nginx service discovery logging (● [660e555](https://github.com/zerocluster/nginx/commit/660e555); 👬 zdm)
+
+Compare with the previous release: [v3.20.4...v3.20.5](https://github.com/zerocluster/nginx/compare/v3.20.4...v3.20.5)
+
 ### v3.20.4 (2026-12-19)
 
 **Bug fixes**:
